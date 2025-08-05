@@ -1,0 +1,57 @@
+key functional requirements of your project
+
+-->project name: onlineBookStore
+project Features:
+User Side/Client side:
+Browse books by category
+
+-->search for books
+view book details
+Add to cart
+place order
+
+-->Admin Side:
+Manage books (CRUD)
+View orders
+View sales analytics (total sales, revenue, top-selling books)
+
+---------------------------------------------
+Steps to create project
+---------------------------------------------
+
+-->Step 1: create Django project and App
+
+Create Project cmd : django-admin startproject 	OnlineBookstore
+change the directory : cd OnlineBookstore
+create Project App : python manage.py startapp bookstore
+Note : Add bookstore to INSTALLED_APPS in settings.py
+
+
+-->step 2: set up Models (models.py)
+
+Run migrations:
+model.py=> I have to create my model class
+python manage.py makemigrations
+python manage.py migrate
+outcome:check your SQLite db two tables will appear
+
+
+
+-->step 3: Create Views(view.py)
+And in the project's urls.py
+
+
+-->step 5:  Templates and Static files
+
+-->Step 6 : create styles.css file
+
+-->Step 7: provided the path in settings.py file
+
+
+--Step 8: create your superuser(admin)
+cmd  : python manage.py createsuperuser
+
+
+
+
+
